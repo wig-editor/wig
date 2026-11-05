@@ -1,4 +1,4 @@
-# Wig (written in go)
+# Wig (experimental text editor)
 
 Hi! Welcome to my text editor page.
 wig is a modal, Vim-like text editor written in Go. I use it as my daily driver, btw.
@@ -8,14 +8,13 @@ Discord: https://discord.gg/p2Ym5EzH2
 [<img src="preview.png">](https://asciinema.org/a/GOLMKg40rnXNlkjNUt3Mt8q2k)
 
 **Note:** wig currently supports go, c, odin and python. 
-Do not edit files that are not backed up. 
+Do not edit files without backups. 
 Wig is still in an early stage of development and may damage your files. But if you are using git that should not be a problem ;)
 
 ### Features
 - LSP autocomplete, goto definition, hover info
 - Tree-sitter support
 - Color themes (borrowed from the Helix text editor)
-- Lots of bugs
 - Macros support
 - Whichkey helper
 - Git gutter, hunk editor
